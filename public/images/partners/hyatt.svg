@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="112 112 376 376" role="img" aria-label="World of Hyatt logo">
+  <title>World of Hyatt</title>
+  <rect x="120" y="120" width="360" height="360" fill="none" stroke="#ffffff" stroke-width="11"/>
+  <g fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-weight="700" text-anchor="middle">
+    <text x="174" y="220" font-size="56">W</text>
+    <text x="238" y="220" font-size="56">O</text>
+    <text x="300" y="220" font-size="56">R</text>
+    <text x="362" y="220" font-size="56">L</text>
+    <text x="426" y="220" font-size="56">D</text>
+    <text x="262" y="328" font-size="56">O</text>
+    <text x="338" y="328" font-size="56">F</text>
+    <text x="174" y="438" font-size="56">H</text>
+    <text x="236" y="438" font-size="56">Y</text>
+    <text x="298" y="438" font-size="56">A</text>
+    <text x="360" y="438" font-size="56">T</text>
+    <text x="422" y="438" font-size="56">T</text>
+  </g>
+  <text x="458" y="442" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">&#174;</text>
+</svg>

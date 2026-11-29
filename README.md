@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tangxu Travel (唐叙旅行) — Next.js Luxury Landing Page
 
-## Getting Started
+A bespoke digital presence for **Tangxu Travel**, an ultra-luxury travel brand dedicated to private expeditions and curated cultural immersion across **Xi'an, Shaanxi, and Gansu** along the ancient Silk Road.
 
-First, run the development server:
+Inspired by industry benchmarks:
+- [Pelorus Travel](https://pelorustravel.com/) — Atmospheric, precision-driven, expedition mindset
+- [Abercrombie & Kent](https://www.abercrombiekent.com/) — Heritage, quiet elegance, consultative luxury
+- [Black Tomato](https://blacktomato.com/) — Experiential storytelling, editorial layouts, emotional curation
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js 15](https://nextjs.org/) (App Router, Server & Client Components)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Typography**: Playfair Display (Serif) & Inter (Sans-Serif) via `next/font/google`
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+
+---
+
+## 🧭 Page Architecture & Sections
+
+1. **Global Navigation (`Navbar`)**:
+   - Fixed, scroll-reactive frosted glass transition
+   - Logo in serif tracked luxury typography
+   - Anchor links: *Experiences*, *Destinations*, *Why Us*, *Beyond Traveling*
+   - Dedicated primary CTA: **"Curate Your Trip →"** with glow hover
+   - Animated mobile drawer with smooth stagger transitions
+
+2. **Hero Section (`Hero`)**:
+   - Full viewport (`100vh`) with cinematic dark palette
+   - Video container with radial vignette and gradient overlay (drop-in ready for `<video>`)
+   - Carousel indicator dots for multi-video storytelling (Xi'an walls, Terracotta, Caravans, Mogao)
+   - Staggered headline entrance with parallax scroll offset
+   - Infinite bouncing scroll cue
+
+3. **Experiences Section (`Experiences`)**:
+   - 6 signature curated journeys (Imperial Xi'an, Silk Road Odyssey, Sacred Mountains, Gansu Wilderness, Culinary Silk Road, Heritage & Harmony)
+   - Aspect ratio cards with bespoke color palettes, duration pills, hover zoom & slide interactions
+
+4. **Destinations Section (`Destinations`)**:
+   - Asymmetric masonry grid highlighting flagship heritage sites
+   - Terracotta Warriors, Ancient City Wall, Mount Huashan, Mogao Caves, Zhangye Danxia, Muslim Quarter
+   - Geolocation badges with integrated links for detailed travel journals/blogs
+
+5. **Why Us Section (`WhyUs`)**:
+   - 4 institutional pillars: Local Heritage, Precision Logistics, 100% Bespoke, Dedicated Journey Architect
+   - Hover glow effects and custom SVG iconography
+   - Silk Road milestones & trust metric counter strip
+
+6. **Beyond Traveling (`BeyondTraveling`)**:
+   - Tailored B2B partnership section for global travel agencies, luxury hotels, corporate retreats, and cultural delegations
+   - High-conversion Trade Access inquiry card with direct lead generation
+
+7. **Trip Curator Modal (`CurateModal`)**:
+   - Interactive, step-by-step luxury trip brief builder
+   - Instant destination multi-selection, travel styles, and traveler inquiry submission
+
+8. **Footer (`Footer`)**:
+   - Editorial top conversion banner
+   - Multi-column directory and private concierge channels
+
+---
+
+## 🚀 Running the Project
 
 ```bash
+# Navigate to the project directory
+cd /mnt/e/projects/tangxu
+
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the live design.
+# tangxu
